@@ -1,0 +1,149 @@
+Culture|1|Quelle est la capitale de la France ?|Paris|Lyon|Marseille|a
+Culture|1|Qui a peint la Joconde ?|Michel-Ange|Leonard de Vinci|Picasso|b
+Culture|1|Dans quel pays se trouve la tour de Pise ?|France|Espagne|Italie|c
+Culture|1|Combien y a-t-il de continents ?|5|7|6|b
+Culture|1|Quelle est la langue officielle du Bresil ?|Espagnol|Portugais|Francais|b
+Culture|1|Qui a ecrit "Romeo et Juliette" ?|Charles Dickens|William Shakespeare|Victor Hugo|b
+Culture|1|Quelle est la monnaie du Japon ?|Won|Yuan|Yen|c
+Culture|1|Dans quelle ville se trouve le Louvre ?|Londres|Rome|Paris|c
+
+Culture|2|Qui a compose "La Flute enchantee" ?|Beethoven|Mozart|Bach|b
+Culture|2|Quel est le plus long fleuve du monde ?|Amazone|Nil|Mississippi|b
+Culture|2|En quelle annee a eu lieu la Revolution francaise ?|1789|1799|1779|a
+Culture|2|Qui a ecrit "1984" ?|Aldous Huxley|George Orwell|Ray Bradbury|b
+Culture|2|Quelle est la plus haute montagne d'Afrique ?|Mont Kenya|Kilimandjaro|Mont Elgon|b
+Culture|2|Quel peintre a coupe son oreille ?|Picasso|Van Gogh|Monet|b
+Culture|2|Quelle civilisation a construit le Machu Picchu ?|Azteques|Incas|Mayas|b
+Culture|2|Combien de cordes a une guitare classique ?|4|6|8|b
+
+Culture|3|Qui a ecrit "A la recherche du temps perdu" ?|Marcel Proust|Andre Gide|Paul Valery|a
+Culture|3|Quel philosophe a ecrit "L'Etre et le Neant" ?|Albert Camus|Jean-Paul Sartre|Maurice Merleau-Ponty|b
+Culture|3|En quelle annee Christophe Colomb a-t-il decouvert l'Amerique ?|1490|1492|1494|b
+Culture|3|Qui a peint "Guernica" ?|Salvador Dali|Pablo Picasso|Joan Miro|b
+Culture|3|Quel est le nom du celebre ballet de Tchaikovski sur les oiseaux ?|Le Lac des cygnes|La Belle au bois dormant|Casse-Noisette|a
+Culture|3|Quelle dynastie chinoise a construit la Cite interdite ?|Tang|Ming|Qing|b
+Culture|3|Qui a dirige l'URSS apres Staline ?|Khrouchtchev|Brejnev|Malenkov|a
+Culture|3|Quel ecrivain a recu le prix Nobel de litterature en 1957 ?|Jean-Paul Sartre|Albert Camus|Andre Malraux|b
+Culture|3|Dans quelle ville se trouve la Sagrada Familia ?|Madrid|Seville|Barcelone|c
+
+
+
+Maths|1|Combien font 2 + 2 ?|3|4|5|b
+Maths|1|Combien y a-t-il de cotes dans un triangle ?|3|4|5|a
+Maths|1|Quel est le resultat de 5 x 0 ?|0|5|1|a
+Maths|1|Quel est le double de 6 ?|12|8|10|a
+Maths|1|Combien vaut la moitie de 10 ?|4|5|6|b
+Maths|1|Quel est le plus grand : 8 ou 5 ?|5|8|les deux|b
+Maths|1|Combien font 10 - 4 ?|6|5|4|a
+Maths|1|Combien y a-t-il de minutes dans une heure ?|60|100|90|a
+Maths|1|Quelle est la valeur de 3 + 7 ?|9|10|11|b
+
+Maths|2|Combien font 12 x 3 ?|36|30|33|a
+Maths|2|Quel est le carre de 5 ?|10|25|15|b
+Maths|2|Quel est le perimetre d'un carre de cote 4 ?|16|12|8|a
+Maths|2|Combien vaut 100 - 37 ?|67|63|73|b
+Maths|2|Si un objet coute 20 euros et qu'il est reduit de 25%, quel est le nouveau prix ?|15|10|12.5|a
+Maths|2|Combien de secondes y a-t-il dans 5 minutes ?|300|60|120|a
+Maths|2|Quelle est la racine carree de 49 ?|6|7|8|b
+Maths|2|Combien font (6 + 4) x 2 ?|20|12|18|a
+
+Maths|3|Quel est le resultat de 3^4 ?|64|81|99|b
+Maths|3|Quelles sont les 10 premières decimales de pi ?|3.1415926535|4.1415926535|3.1416936636|a
+Maths|3|Quel est le derivee de f(x)=3x^2 ?|6x|3x|x^2|a
+Maths|3|Si f(x)=2x+1, quelle est l'image de -3 ?|-5|-6|-7|a
+Maths|3|Quelle est l'integrale de 2x ?|x^2 + C|2x^2 + C|x + C|a
+Maths|3|Combien de solutions pour l'equation x^2 + 1 = 0 dans R ?|0|1|2|a
+Maths|3|Quel est le determinant de la matrice [[1,2],[3,4]] ?|-2|10|1|a
+Maths|3|Quel est le resultat de ln(e^3) ?|3|1|e^3|a
+
+
+
+
+Informatique|1|Quel est l'unite de mesure de la memoire ?|Metres|Octets|Pixels|b
+Informatique|1|Combien de bits dans un octet ?|8|4|16|a
+Informatique|1|Quel est le composant principal d'un ordinateur ?|Clavier|Processeur|Ecran|b
+Informatique|1|Quel peripherique sert a saisir du texte ?|Ecran|Clavier|Souris|b
+Informatique|1|Quel est le systeme d'exploitation cree par Microsoft ?|Linux|Windows|MacOS|b
+Informatique|1|Que signifie "www" ?|World Wide Web|Wide Web World|Web World Wide|a
+Informatique|1|Un fichier .jpg est une image ?|Oui|Non|Parfois|a
+Informatique|1|Que permet la touche Ctrl+S ?|Sauvegarder|Supprimer|Scanner|a
+Informatique|1|Qu'est-ce qu'une URL ?|Une image|Une adresse web|Un virus|b
+
+Informatique|2|Que signifie HTML ?|HighText Machine Language|HyperText Markup Language|Hyper Tool Multi Language|b
+Informatique|2|Quel langage est utilise pour styliser une page web ?|HTML|Python|CSS|c
+Informatique|2|Quelle est la fonction principale d'un algorithme ?|Stocker|Afficher|Resoudre un probleme|c
+Informatique|2|Quel est le langage principal pour developper en Android ?|Python|Java|Swift|b
+Informatique|2|Que signifie le sigle IP dans une adresse IP ?|Internet Protocol|Input Process|Information Path|a
+Informatique|2|A quoi sert un antivirus ?|A accelerer l'ordinateur|A supprimer les fichiers|A proteger contre les programmes malveillants|c
+Informatique|2|Quelle extension correspond a un fichier executable sur Windows ?|.exe|.txt|.doc|a
+Informatique|2|Que signifie le "C" dans CPU ?|Central|Control|Computer|a
+
+Informatique|3|Quel est le port par defaut du protocole HTTP ?|80|443|21|a
+Informatique|3|Quelle commande Linux affiche le contenu d'un dossier ?|ls|cd|mkdir|a
+Informatique|3|Que signifie OOP ?|Operating On Processor|Object Oriented Programming|Open Operating Protocol|b
+Informatique|3|Quel est le resultat de 5 << 1 en binaire ?|10|5|10 (decimal)|c
+Informatique|3|Quel protocole securise les communications web ?|FTP|HTTP|HTTPS|c
+Informatique|3|Quel est l'acronyme du processus de developpement Agile ?|SCRUM|LAN|SQL|a
+Informatique|3|Quel est le role d'une base de donnees ?|Stocker des images|Sauvegarder du code|Stocker des informations structurees|c
+Informatique|3|Que fait une fonction recursive ?|Se repete elle-meme|Boucle infinie|Affecte une variable|a
+
+
+
+
+Sport|1|Combien de joueurs y a-t-il dans une equipe de football ?|10|11|12|b
+Sport|1|Dans quel sport utilise-t-on une raquette ?|Football|Tennis|Natation|b
+Sport|1|Combien de temps dure un match de football ?|80 minutes|90 minutes|100 minutes|b
+Sport|1|Quel sport pratique-t-on sur un terrain avec des paniers ?|Volleyball|Basketball|Handball|b
+Sport|1|Combien y a-t-il de joueurs dans une equipe de basketball sur le terrain ?|4|5|6|b
+Sport|1|Dans quel sport lance-t-on une balle dans des quilles ?|Bowling|Golf|Tennis|a
+Sport|1|Quelle couleur de carton signifie l'exclusion en football ?|Jaune|Orange|Rouge|c
+Sport|1|Combien de sets faut-il gagner pour remporter un match de tennis masculin en Grand Chelem ?|2|3|4|b
+
+Sport|2|Combien de tours compte une piste d'athletisme standard ?|300m|400m|500m|b
+Sport|2|Dans quel sport utilise-t-on le terme "strike" ?|Golf|Bowling|Baseball|b
+Sport|2|Quelle est la duree d'une periode au basketball NBA ?|10 minutes|12 minutes|15 minutes|b
+Sport|2|Combien de joueurs composent une equipe de rugby a XV ?|13|15|17|b
+Sport|2|Dans quel sport trouve-t-on le terme "smash" ?|Tennis|Football|Cyclisme|a
+Sport|2|Quelle est la distance d'un marathon ?|40,195 km|42,195 km|44,195 km|b
+Sport|2|Combien de manches compte un match de baseball ?|7|9|11|b
+Sport|2|Dans quel sport utilise-t-on un "putter" ?|Tennis|Golf|Hockey|b
+
+Sport|3|Qui detient le record du monde du 100m masculin ?|Carl Lewis|Usain Bolt|Justin Gatlin|b
+Sport|3|En quelle annee ont eu lieu les premiers Jeux Olympiques modernes ?|1894|1896|1900|b
+Sport|3|Quel pays a remporte la premiere Coupe du Monde de football ?|Bresil|Argentine|Uruguay|c
+Sport|3|Combien de Grand Chelem Rafael Nadal a-t-il remporte en tennis ?|20|22|24|b
+Sport|3|Qui a marque le plus de buts en Coupe du Monde de football ?|Pele|Ronaldo|Miroslav Klose|c
+Sport|3|Dans quel sport Michael Jordan est-il devenu celebre ?|Baseball|Basketball|Football americain|b
+Sport|3|Quelle est la vitesse maximale atteinte par Usain Bolt sur 100m ?|43,5 km/h|45,0 km/h|44,72 km/h|c
+Sport|3|Combien de fois le Bresil a-t-il remporte la Coupe du Monde de football ?|4|5|6|b
+Sport|3|Qui detient le record de victoires en Formule 1 ?|Ayrton Senna|Michael Schumacher|Lewis Hamilton|c
+
+
+
+JeuxVideos|1|Quel personnage doit sauver la princesse Peach ?|Link|Mario|Sonic|b
+JeuxVideos|1|De quelle couleur est Sonic ?|Rouge|Vert|Bleu|c
+JeuxVideos|1|Dans quel jeu incarne-t-on un plombier ?|Zelda|Super Mario|Tetris|b
+JeuxVideos|1|Quel animal est Pikachu ?|Chat|Chien|Souris|c
+JeuxVideos|1|Quelle console a ete creee par Nintendo ?|PlayStation|Xbox|Switch|c
+JeuxVideos|1|Dans quel jeu construit-on avec des blocs ?|Minecraft|FIFA|Call of Duty|a
+JeuxVideos|1|Quel personnage porte un chapeau vert et sauve Zelda ?|Mario|Link|Sonic|b
+
+JeuxVideos|2|Quelle entreprise a cree la PlayStation ?|Microsoft|Nintendo|Sony|c
+JeuxVideos|2|Dans quel jeu trouve-t-on des Creepers ?|Fortnite|Minecraft|Roblox|b
+JeuxVideos|2|Quel jeu de bataille royale a ete developpe par Epic Games ?|PUBG|Apex Legends|Fortnite|c
+JeuxVideos|2|Dans Street Fighter, quel est le coup special de Ryu ?|Hadoken|Shoryuken|Tatsumaki|a
+JeuxVideos|2|Quel studio a developpe Grand Theft Auto ?|Ubisoft|Rockstar Games|EA Games|b
+JeuxVideos|2|Dans Pokemon, combien de types differents existent-il ?|16|18|20|b
+JeuxVideos|2|Quel jeu met en scene Master Chief ?|Gears of War|Halo|Call of Duty|b
+JeuxVideos|2|Dans quel jeu incarne-t-on Lara Croft ?|Uncharted|Tomb Raider|Assassin's Creed|b
+
+JeuxVideos|3|Qui est le createur de Minecraft ?|Shigeru Miyamoto|Notch|Hideo Kojima|b
+JeuxVideos|3|En quelle annee est sorti le premier Super Mario Bros ?|1983|1985|1987|b
+JeuxVideos|3|Quel jeu a popularise le genre "battle royale" ?|Fortnite|PUBG|H1Z1|c
+JeuxVideos|3|Dans la serie Metal Gear, qui est le createur principal ?|Hironobu Sakaguchi|Hideo Kojima|Satoru Iwata|b
+JeuxVideos|3|Quel est le nom du protagoniste de la serie Assassin's Creed (premier jeu) ?|Ezio|Connor|Altair|c
+JeuxVideos|3|Combien d'exemplaires Tetris a-t-il vendus approximativement ?|100 millions|200 millions|500 millions|c
+JeuxVideos|3|Quel jeu a remporte le Game Award du "Jeu de l'annee" en 2018 ?|Red Dead Redemption 2|God of War|Spider-Man|b
+JeuxVideos|3|Dans quelle ville se deroule Grand Theft Auto Vice City ?|Los Angeles|Miami|New York|b
+JeuxVideos|3|Quel est le nom de l'intelligence artificielle dans Portal ?|HAL 9000|GLaDOS|Cortana|b
+
